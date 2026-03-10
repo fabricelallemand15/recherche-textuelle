@@ -2,6 +2,8 @@
 
 Application web de démonstration des algorithmes de recherche textuelle, développée pour l'enseignement de la **NSI Terminale**. Cette application compare visuellement l'algorithme **naïf** avec l'algorithme optimisé de **Boyer-Moore-Horspool (BMH)**.
 
+[Démo en ligne](https://sitelf.fr/divers/BMH/)
+
 ## 📋 Présentation
 
 Cette application interactive permet de visualiser **pas à pas** le fonctionnement de deux algorithmes de recherche de motif dans un texte :
