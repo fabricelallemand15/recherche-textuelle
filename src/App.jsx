@@ -410,10 +410,13 @@ export default function App() {
           <div style={{ fontSize: 13, color: GRAY, lineHeight: 1.6 }}>
             <span style={{ fontWeight: 600, color: DARK }}>© 2026 Fabrice LALLEMAND</span> avec l'aide de{" "}
             <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>Claude.ai</a>.{" "}
-            Licence{" "}
-            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>CC BY-NC-SA 4.0</a>.
+            Code source sous licence{" "}
+            <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>MIT</a>{" "}—{" "}
+            <a href="https://github.com/fabricelallemand15/recherche-textuelle" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>
+              ⌨ Code source sur GitHub
+            </a>.
             <span style={{ display: "block", fontSize: 12, color: MUTED, marginTop: 2 }}>
-              Attribution requise · Utilisation non commerciale · Partage dans les mêmes conditions
+              Utilisation, modification et distribution libres — attribution requise
             </span>
           </div>
         </div>
@@ -422,5 +425,3 @@ export default function App() {
     </div>
   );
 }
-// Copyright 2026 - Fabrice LALLEMAND
-// SPDX-License-Identifier: MIT
