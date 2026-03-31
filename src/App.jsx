@@ -412,8 +412,8 @@ export default function App() {
             <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>Claude.ai</a>.{" "}
             Code source sous licence{" "}
             <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>MIT</a>{" "}—{" "}
-            <a href="https://github.com/fabricelallemand15/recherche-textuelle" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>
-              ⌨ Code source sur GitHub
+            <a href="https://forge.apps.education.fr/lallemandfabrice/recherche-textuelle" target="_blank" rel="noopener noreferrer" style={{ color: BLUE, textDecoration: "none", fontWeight: 500 }}>
+              ⌨ Code source sur La Forge
             </a>.
             <span style={{ display: "block", fontSize: 12, color: MUTED, marginTop: 2 }}>
               Utilisation, modification et distribution libres — attribution requise
